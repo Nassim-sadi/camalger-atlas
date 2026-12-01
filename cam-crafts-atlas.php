@@ -2,7 +2,7 @@
 /**
  * Plugin Name: CAM Crafts Atlas
  * Description: Editable artisan activity directory with import and a public search endpoint.
- * Version: 1.3.0
+ * Version: 1.4.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: cam-crafts-atlas
@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('CAM_CRAFTS_ATLAS_VERSION', '1.3.0');
+define('CAM_CRAFTS_ATLAS_VERSION', '1.4.0');
 define('CAM_CRAFTS_ATLAS_POST_TYPE', 'cam_activity');
 define('CAM_CRAFTS_ATLAS_META_PREFIX', '_cam_');
 define('CAM_CRAFTS_ATLAS_IMPORT_SOURCE', 'workbook:القائمة بالعربية; French PDF matched by code');
@@ -46,6 +46,9 @@ function cam_crafts_atlas_register_post_type() {
 		'sector_code'     => 'string',
 		'branch_field'    => 'string',
 		'content_fr'      => 'string',
+		'content_ar_source' => 'string',
+		'content_ar_review_status' => 'string',
+		'french_content_source' => 'string',
 		'legal_conditions'=> 'string',
 		'sort_order'      => 'integer',
 		'source_ref'      => 'string',
@@ -98,7 +101,14 @@ function cam_crafts_atlas_render_meta_box(WP_Post $post) {
 		}
 		echo '</p>';
 	}
-	echo '<p class="description">يُكتب الوصف العربي في محرر المحتوى أعلاه. لا تُدخل شروطاً قانونية غير مؤكدة.</p></div>';
+	echo '<p class="description">يُكتب الوصف العربي في محرر المحتوى أعلاه. لا تُدخل شروطاً قانونية غير مؤكدة.</p>';
+	$ar_source = get_post_meta($post->ID, CAM_CRAFTS_ATLAS_META_PREFIX . 'content_ar_source', true);
+	if ($ar_source === 'french_translation') {
+		echo '<p class="notice notice-warning inline"><strong>الوصف العربي مترجم عن الفرنسية ويحتاج إلى مراجعة تحريرية.</strong></p>';
+	} elseif ($ar_source === 'arabic_markdown') {
+		echo '<p class="description">الوصف العربي مستخرج من نسخة Markdown للـPDF ويحتاج إلى مراجعة النص المستخرج.</p>';
+	}
+	echo '</div>';
 }
 
 add_action('save_post_' . CAM_CRAFTS_ATLAS_POST_TYPE, 'cam_crafts_atlas_save_meta');
@@ -157,10 +167,11 @@ function cam_crafts_atlas_render_import_page() {
 	$audit = cam_crafts_atlas_audit_data();
 	echo '<div class="wrap"><h1>استيراد أنشطة أطلس الحرف</h1>';
 	echo '<p>يضيف الاستيراد الأنشطة ذات الرموز غير الموجودة ويحافظ على السجلات الموجودة وتعديلاتها. السجلات التي أنشأها المستورد يمكن إرجاعها إلى سلة المهملات، أما السجلات اليدوية فتظل كما هي.</p>';
-	echo '<p>ملف البيانات الحالي يحتوي على 338 نشاطاً. الوصف الفرنسي متوفر لـ334 نشاطاً؛ والرموز التالية لم يُعثر لها على وصف في ملف PDF الفرنسي: 01-05-002، 02-14-013، 02-17-006، 03-22-007.</p>';
 	$report = cam_crafts_atlas_get_match_report();
-	$arabic_matches = absint($report['arabic_pdf_content_matches'] ?? 0);
-	echo '<p>تمت مطابقة الأوصاف العربية مع رموز الأنشطة في ملف PDF لـ' . esc_html((string) $arabic_matches) . ' نشاطاً. الأوصاف غير المطابقة متروكة فارغة للمراجعة.</p>';
+	$arabic_matches = absint($report['arabic_content_matches'] ?? 0);
+	$translated_matches = absint($report['french_translation_matches'] ?? 0);
+	$french_matches = absint($report['french_content_matches'] ?? 0);
+	echo '<p>ملف البيانات يحتوي على 338 نشاطاً؛ يتوفر وصف عربي لـ' . esc_html((string) $arabic_matches) . ' نشاطاً، منها ' . esc_html((string) $translated_matches) . ' ترجمة عن الفرنسية معلّمة للمراجعة. يتوفر وصف فرنسي لـ' . esc_html((string) $french_matches) . ' نشاطاً.</p>';
 	echo '<h2>مطابقة السجلات</h2><table class="widefat striped" style="max-width:850px"><tbody>';
 	$labels = [
 		'source_count'       => 'أنشطة في ملف الاستيراد',
@@ -515,7 +526,7 @@ function cam_crafts_atlas_import_one($row, &$job) {
 		$job['errors'][] = 'تعذر استيراد الرمز ' . $code . ': ' . $post_id->get_error_message();
 		return;
 	}
-	$keys = ['activity_code', 'activity_name_fr', 'content_fr', 'legal_conditions', 'sort_order', 'source_ref', 'match_status'];
+	$keys = ['activity_code', 'activity_name_fr', 'content_fr', 'legal_conditions', 'sort_order', 'source_ref', 'match_status', 'content_ar_source', 'content_ar_review_status', 'french_content_source'];
 	foreach ($keys as $key) {
 		if (array_key_exists($key, $row)) {
 			$value = $key === 'sort_order' ? absint($row[$key]) : sanitize_textarea_field((string) ($row[$key] ?? ''));
@@ -535,6 +546,11 @@ function cam_crafts_atlas_backfill_activity($post_id, $row, $code_parts) {
 	$source_content_ar = trim((string) ($row['content_ar'] ?? ''));
 	if ($content_ar === '' && $source_content_ar !== '') {
 		wp_update_post(['ID' => $post_id, 'post_content' => wp_kses_post($source_content_ar)]);
+		foreach (['content_ar_source', 'content_ar_review_status'] as $source_key) {
+			if (!empty($row[$source_key])) {
+				update_post_meta($post_id, CAM_CRAFTS_ATLAS_META_PREFIX . $source_key, sanitize_key($row[$source_key]));
+			}
+		}
 		$changed = true;
 	}
 	$sector = cam_crafts_atlas_get_sector($code_parts[1], $code_parts[2]);
@@ -544,6 +560,7 @@ function cam_crafts_atlas_backfill_activity($post_id, $row, $code_parts) {
 		'activity_name_fr' => $row['activity_name_fr'] ?? '',
 		'branch_field'     => $sector['sector_name_ar'] ?? '',
 		'content_fr'       => $row['content_fr'] ?? '',
+		'french_content_source' => $row['french_content_source'] ?? '',
 		'legal_conditions' => $row['legal_conditions'] ?? '',
 		'sort_order'       => absint($row['sort_order'] ?? 0),
 	];
@@ -632,6 +649,8 @@ function cam_crafts_atlas_format_item(WP_Post $post) {
 		'sector_code'      => $sector_code,
 		'branch_field'     => (string) ($get('branch_field') ?: ($sector['sector_name_ar'] ?? '')),
 		'content_ar'       => html_entity_decode(wp_strip_all_tags(strip_shortcodes($post->post_content)), ENT_QUOTES, get_bloginfo('charset')),
+		'content_ar_source' => (string) $get('content_ar_source'),
+		'content_ar_review_status' => (string) $get('content_ar_review_status'),
 		'content_fr'       => (string) $get('content_fr'),
 		'legal_conditions' => (string) $get('legal_conditions'),
 		'sort_order'       => (int) $get('sort_order'),

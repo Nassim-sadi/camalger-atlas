@@ -28,11 +28,11 @@ The response contains `items`, `total`, `page`, `per_page`, and `total_pages`. O
 
 ## Data audit
 
-The supplied workbook contains 338 Arabic names and 338 French names. The Arabic PDF descriptions were matched by printed activity code for 257 records; unmatched descriptions are left blank. The French PDF content is available for 334 records. Sector names are stored once in `data/sectors.json` and joined by the field and sector portions of the activity code. Audit details and unmatched codes are documented in `data/match-report.json`. Legal conditions remain blank because the source does not provide verified per-activity legal text.
+The supplied workbook contains 338 Arabic names and 338 French names. There are 337 Arabic descriptions: 257 matched from the Arabic PDF, five recovered from its Markdown conversion, and 75 translated from French. Translations are marked `content_ar_source: french_translation` and `content_ar_review_status: pending`; the editor displays a review notice, and the public endpoint exposes those markers. One activity, `03-22-007`, still has no source description. French descriptions are available for 337 activities after recovering three rows from Markdown; `03-22-007` is also the single French description still missing. Sector names are stored once in `data/sectors.json` and joined by the field and sector portions of the activity code. Audit details are documented in `data/match-report.json`. Legal conditions remain blank because the source does not provide verified per-activity legal text.
 
 Reset moves only importer-origin records to WordPress Trash. It recognizes new records by a dedicated hidden marker and legacy records by the source-reference metadata written by the earlier importer. Manual records without importer provenance are preserved. Re-import adds missing activities and backfills blank fields on existing activity codes; nonblank editor fields are preserved.
 
-GitHub Actions creates an installable ZIP artifact for pushes. Pushing a version tag such as `v1.3.0` also creates a GitHub Release with the ZIP attached.
+GitHub Actions creates an installable ZIP artifact for pushes. Pushing a version tag such as `v1.4.0` also creates a GitHub Release with the ZIP attached.
 
 The admin reconciliation separates imported-source coverage from the total WordPress post count and lists duplicate codes, records with unrecognized codes, and records without a code. Import and reset run in 20-record AJAX batches with progress and can be stopped after the current batch. Stopping an operation keeps completed work; rerunning import is safe, and reset remains recoverable through Trash.
 

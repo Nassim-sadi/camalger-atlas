@@ -291,12 +291,14 @@
         "activity_name_fr":  "Artisan ferronnier d’art. (Ferronnerie d’art).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الحدادة الفنية.\n- صناعة الشمعدانات وحوامل الشموع والثريات والمصابيح الأرضية وما شابه.\n- صناعة مختلف المصنوعات والقطع الحديدية، مثل الشبك والأبواب والدرابزينات والحواجز.",
         "content_fr":  "01-03-002 Artisan ferronnier d’art. -Tous travaux de ferronnerie d’art (*) (Ferronnerie d’art). -Fabrication de chandeliers, bougeoirs, lustres, lampadaires, etc.…. -Tous autres ouvrages ou articles en fer :grilles,portes,rampes,balustrades…etc",
         "legal_conditions":  "",
         "sort_order":  23,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-003",
@@ -304,12 +306,14 @@
         "activity_name_fr":  "Artisan dinandier. (Dinanderie).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المشغولات من النحاس والنحاس الأصفر، مثل المزهريات والصواني وأباريق الشاي والقهوة وكؤوس الشاي وغيرها.\n- صناعة المشغولات النحاسية المحفورة والمنقوشة لأغراض الزينة وتأثيث المنازل.",
         "content_fr":  "01-03-003 Artisan dinandier. - Fabrication d’articles travaillés en cuivre (*) (Dinanderie). et laiton (vases, plateaux, théières, cafetières et verres à thé etc…) -Fabrication d’articles en cuivre ciselé et sculpté de décoration et d’ameublement.",
         "legal_conditions":  "",
         "sort_order":  24,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-004",
@@ -317,12 +321,14 @@
         "activity_name_fr":  "Artisan  en cuivre repoussé\n(repoussage     et     sculpture     sur cuivre)",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الطرق البارز والنحت على النحاس.",
         "content_fr":  "01-03-004 Artisan en cuivre repoussé -Tous travaux de repoussage et sculpture (repoussage et sculpture sur sur cuivre cuivre)",
         "legal_conditions":  "",
         "sort_order":  25,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-005",
@@ -330,12 +336,14 @@
         "activity_name_fr":  "Artisan ciseleur. (Ciselure).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الحفر والنقش على المعادن، مثل النحاس والبرونز والقصدير وغيرها.\n- صناعة القطع المنقوشة، مثل الصواني والصناديق، لأغراض الزينة.",
         "content_fr":  "01-03-005 Artisan ciseleur. - Tous travaux de ciselure sur métaux (Ciselure). (cuivre, bronze, étain et autres). - Fabrication d’ouvrages ciselés (plateaux, coffrets) destinés à l’ornementation.",
         "legal_conditions":  "",
         "sort_order":  26,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-006",
@@ -343,12 +351,14 @@
         "activity_name_fr":  "Artisan         fabricant         d’armes traditionnelles.\n(Armurerie traditionnelle).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأسلحة التقليدية القديمة المخصصة للاحتفالات والأنشطة الثقافية والفلكلورية، مثل البنادق والطبنجات والسيوف.\n- صناعة مختلف الأسلحة القديمة لأغراض الزينة والديكور.\nأنشطة إضافية:\n- إصلاح الأسلحة التقليدية وترميمها.",
         "content_fr":  "01-03-006 Artisan fabricant d’armes -Fabrication d’armes anciennes -Réparation et traditionnelles. traditionnelles destinées aux festivités et restauration (Armurerie traditionnelle). activités culturelles et folkloriques (fusils, d’armes tromblons, cimeterres etc.…). traditionnelles. -Fabrication de toutes armes anciennes pour la décoration et l’ornementation.",
         "legal_conditions":  "",
         "sort_order":  27,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-007",
@@ -356,12 +366,14 @@
         "activity_name_fr":  "Artisan bijoutier traditionnel. (Bijouterie traditionnelle).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الحلي والمشغولات المرصعة والمنقوشة من الفضة والمعادن العادية، مثل الأساور والسلاسل والخواتم والساعات الصغيرة والأقراط والدبابيس والقلائد والأحزمة وغيرها.\n- تشكيل الكهرمان والمرجان المخصصين لصناعة الحلي التقليدية.\nأنشطة إضافية:\n- إصلاح الحلي التقليدية.",
         "content_fr":  "01-03-007 Artisan bijoutier traditionnel. - Fabrication de bijoux, ouvrages sertis, -Réparation des (Bijouterie traditionnelle). ciselés en argent et en métaux communs, bijoux (bracelets, chaînes, chaînettes, bagues, traditionnels. pendulettes, boucles d’oreilles, broches, colliers, ceintures etc.…) - Travail de l’ambre et du corail destinés à la bijouterie traditionnelle.",
         "legal_conditions":  "",
         "sort_order":  28,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-03-008",
@@ -369,12 +381,14 @@
         "activity_name_fr":  "Artisan en forge traditionnelle. (Forge traditionnelle).",
         "field_code":  "01",
         "sector_code":  "03",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأدوات والمعدات الزراعية ومختلف المصنوعات والقطع من الحديد المطاوع، مثل الأبواب والشبك والقضبان وغيرها.\nأنشطة إضافية:\n- اللحام.\n- إحداد حوافر الحيوانات.\n- إصلاح الأدوات والمعدات الزراعية.",
         "content_fr":  "01-03-008 Artisan en forge traditionnelle. -Fabrication d’outils et matériels agricoles - Soudage (Forge traditionnelle). et de tous ouvrages ou articles en fer forgé -Ferrage (portes, grilles, barreaux, etc.…). d’animaux -Réparation d’outils et matériels agricoles. 04-TRAVAIL DU BOIS, DERIVES ET ASSIMILES code Identification de la Profession Contenu Activités accessoires Artisanale et libellé de l’activité principale",
         "legal_conditions":  "",
         "sort_order":  29,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-001",
@@ -382,12 +396,14 @@
         "activity_name_fr":  "Artisan fabricant de tamis et cardes (Fabrication  de tamis et cardes)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المناخل وأمشاط تمشيط الصوف وأدوات التمشيط التقليدية الأخرى.\nأنشطة إضافية:\n- إصلاح المناخل وأمشاط التمشيط.\n- بيع منتجات الحياكة بالقش والمواد النباتية.",
         "content_fr":  "01-04-001 Artisan fabricant de tamis et cardes - Fabrication de tamis et de peignes -Réparation de tamis (Fabrication de tamis et cardes) à carder, cardes et autres outils et cardes. servant au travail traditionnel de la -Vente d’articles de laine. vannerie et sparterie.",
         "legal_conditions":  "",
         "sort_order":  30,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-002",
@@ -395,12 +411,14 @@
         "activity_name_fr":  "Artisan boisselier. (Fabrication  de boissellerie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأواني وأدوات المائدة الخشبية، مثل المغارف والملاعق والشوك والأطباق والصواني والملاعق المسطحة وألواح التقطيع والنشابات وغيرها.\n- صناعة مقابض المكانس والمجارف والمعاول وغيرها.",
         "content_fr":  "01-04-002 Artisan boisselier. -Fabrication d’ustensiles, vaisselles (Fabrication de boissellerie). de table en bois. (louches, cuillères, fourchettes, plats, plateaux, spatules, planches à hacher, rouleaux à pâtisserie etc.…) -fabrication de manches à balais, manches à pelle, manches à pioche…etc.",
         "legal_conditions":  "",
         "sort_order":  31,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-003",
@@ -408,12 +426,14 @@
         "activity_name_fr":  "Artisan ébéniste d’art. (Fabrication  d’ébénisterie d’art).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأثاث الخشبي المشغول والمطعّم ومختلف قطع التأثيث الفني.\n- صناعة ألواح وكسوات الجدران الخشبية.\nأنشطة إضافية:\n- ترميم قطع النجارة والأثاث الفني.\n- تنفيذ أعمال تركيب التطعيم الخشبي.",
         "content_fr":  "01-04-003 Artisan ébéniste d’art. -Fabrication de meubles en bois -Restauration (*) (Fabrication d’ébénisterie d’art). travaillés, incrustés et tous articles d’articles d’ameublement d’art. d’ébénisterie et -Fabrication de boiserie de meubles d’art. revêtement des murs. -Tous travaux de pose de marqueterie.",
         "legal_conditions":  "",
         "sort_order":  32,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-004",
@@ -421,12 +441,14 @@
         "activity_name_fr":  "Artisan doreur et sculpteur sur bois. (Dorure et sculpture sur bois).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ أعمال تشكيل الخشب وتشطيبه، بما يشمل التذهيب والحفر والنحت.\n- صناعة مختلف القطع الخشبية المذهبة والمنحوتة.\nأنشطة إضافية:\n- صناعة الطاولات والمناضد الصغيرة المطعّمة.\n- إصلاح وترميم القطع الفنية الخشبية المنحوتة.",
         "content_fr":  "01-04-004 Artisan doreur et sculpteur sur bois. -Travaux à façon du bois et finissage -Fabrication de (Dorure et sculpture sur bois). (dorure, gravure et sculpture du tables et guéridons bois). incrustés. - Fabrication de tous objets en bois -Réparation et dorés et sculptés. restauration d’objets d’art en bois sculptés.",
         "legal_conditions":  "",
         "sort_order":  33,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-005",
@@ -434,12 +456,14 @@
         "activity_name_fr":  "Artisan marqueteur. (Marqueterie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة مشغولات من الخشب أو المعدن أو مواد أخرى متعددة الألوان.\n- تنفيذ أعمال تزيين الأثاث بالتطعيم.\nأنشطة إضافية:\n- صناعة الطاولات والمناضد الصغيرة المطعّمة.",
         "content_fr":  "01-04-005 Artisan marqueteur. - Fabrication de tous ouvrages de - Fabrication de (Marqueterie). bois, de métal ou d’autres matières tables et guéridons de diverses couleurs. incrustés. -Tous travaux de décoration sur meubles par incrustation.",
         "legal_conditions":  "",
         "sort_order":  34,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-006",
@@ -447,12 +471,14 @@
         "activity_name_fr":  "Artisan luthier. (Lutherie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الآلات الموسيقية الوترية التقليدية، مثل العود والكمان والمندولين والمندول والرباب والإمزاد والقيثارة والقنبري وغيرها.\nأنشطة إضافية:\n- إصلاح الآلات الموسيقية الوترية التقليدية وترميمها وبيعها.\n- بيع الأوتار.",
         "content_fr":  "01-04-006 Artisan luthier. -Fabrication d’instruments de - Réparation et (Lutherie). musique traditionnels à cordes (luth, restauration et violon, mandoline, mandole, vente rebab,imzad,kouitra,goumbri,,etc.…) d’instruments de musique traditionnels à cordes. - Vente de cordes. code Identification de la Profession Artisanale Contenu Activités et libellé de l’activité principale accessoires",
         "legal_conditions":  "",
         "sort_order":  35,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-007",
@@ -460,12 +486,14 @@
         "activity_name_fr":  "Artisan    fabricant    d’instruments    de musique traditionnels.\n(Fabrication  d’instruments  de  musique traditionnels).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المزامير والقِرَب والدرابك والطبول والدفوف وجميع الآلات الموسيقية التقليدية غير الوترية.\nأنشطة إضافية:\n- إصلاح الآلات الموسيقية التقليدية غير الوترية وترميمها وبيعها.",
         "content_fr":  "01-04-007 Artisan fabricant d’instruments de - Fabrication de flûtes, cornemuses, -Réparation, musique traditionnels. derboukas, tambours, tambourins et restauration et (Fabrication d’instruments de musique tous instruments de musique vente traditionnels). traditionnels, autres que les d’instruments de instruments à cordes. musique traditionnels et autres qu’à cordes",
         "legal_conditions":  "",
         "sort_order":  36,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-008",
@@ -473,12 +501,14 @@
         "activity_name_fr":  "Artisan tabletier. (Tabletterie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة القطع الصغيرة بالتقطيع والتركيب والتشكيل من الخشب الصلب والعظم والعاج ومواد أخرى، مثل رقع الشطرنج وألعاب الطاولة.",
         "content_fr":  "01-04-008 Artisan tabletier. -Fabrication de petits objets par (Tabletterie). découpage, assemblage, formage à base de bois dur et os, ivoire ou en autres matières…etc. (échiquier, damiers et jeux de sociétés).",
         "legal_conditions":  "",
         "sort_order":  37,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-009",
@@ -486,12 +516,14 @@
         "activity_name_fr":  "Artisan façonneur de la corne. (Façonnage de la corne).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المشغولات من القرون لأغراض الزينة والاستخدامات الأخرى، مثل الأمشاط وملاعق الأحذية وغيرها.",
         "content_fr":  "01-04-009 Artisan façonneur de la corne. -Fabrication d’articles en cornes (Façonnage de la corne). destinés à la décoration et autres usages(peignes,chausse-pieds,etc.…)",
         "legal_conditions":  "",
         "sort_order":  38,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-010",
@@ -499,12 +531,14 @@
         "activity_name_fr":  "Artisan pipier. (Piperie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة سدادات الغلايين.\n- صناعة الغلايين ومستلزمات التدخين الأخرى، مثل علب التبغ وحوامل السجائر.",
         "content_fr":  "01-04-010 Artisan pipier. - Fabrication de bouchons de pipes. (Piperie). -Fabrication de pipes et autres pour fumeurs (tabatières, fume-cigarette etc.…).",
         "legal_conditions":  "",
         "sort_order":  39,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-011",
@@ -512,12 +546,14 @@
         "activity_name_fr":  "Artisan fabricant d’articles d’art en bois précieux.\n(Fabrication   d’articles   d’art   en   bois précieux).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة التماثيل الصغيرة والقطع الفنية والزخرفية، مثل الثريات والصناديق وغيرها من القطع الفنية.",
         "content_fr":  "01-04-011 Artisan fabricant d’articles d’art en bois - Fabrication de statuettes, objets en précieux. fantaisie et d’ornementation (lustres, (Fabrication d’articles d’art en bois coffrets et autres objets d’art). précieux).",
         "legal_conditions":  "",
         "sort_order":  40,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-012",
@@ -525,12 +561,14 @@
         "activity_name_fr":  "Artisan vannier. (Vannerie, sparterie).",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة مختلف منتجات الحياكة بالقش والمواد النباتية، مثل الحصير والسجاد والسلال والقفف وسائر الأوعية المنزلية.\n- صناعة الحبال المخصصة لتنجيد المقاعد ومساندها، وصناعة الحواجز والحصائر والمراوح وقبعات القش والمكانس وغيرها من الأدوات المنزلية.",
         "content_fr":  "01-04-012 Artisan vannier. -Fabrication de tous objets de (*) (Vannerie, sparterie). vannerie et sparterie (nattes, tapis, paniers, corbeilles et autres récipients, cordes destinées au garnissage des siéges et dossiers de siéges, bardage, éventais, chapeaux de paille, balais et autres articles d’usage domestique)",
         "legal_conditions":  "",
         "sort_order":  41,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-013",
@@ -538,12 +576,14 @@
         "activity_name_fr":  "Artisan  fabriquant  d’objet  en  osier  et rotin et roseau\n(Fabrication d’objet  et meubles en osier et en  rotin et roseau)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة القطع والأثاث من الصفصاف والروطان والقصب.\nأنشطة إضافية:\n- إصلاح القطع والأثاث المصنوع من الصفصاف والروطان والقصب.",
         "content_fr":  "01-04-013 Artisan fabriquant d’objet en osier et - Fabrication d’objets et meubles en -Réparation rotin et roseau osier, et rotin et en roseau d’objets et (Fabrication d’objet et meubles en osier meubles et en rotin et roseau) fabriqués en osier et rotin et en roseau",
         "legal_conditions":  "",
         "sort_order":  42,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-014",
@@ -551,12 +591,14 @@
         "activity_name_fr":  "Artisan   fabriquant   de   palissades roseau\n(Fabrication  de palissades en roseau)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال القصب المخصصة لصناعة الحواجز والستائر الشبكية من القصب.",
         "content_fr":  "01-04-014 Artisan fabriquant de palissades en -Tous travaux sur le roseau destinés roseau à la fabrication de palissades et du (Fabrication de palissades en roseau) latté roseau",
         "legal_conditions":  "",
         "sort_order":  43,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-015",
@@ -564,12 +606,14 @@
         "activity_name_fr":  "Artisan  fabricant  d’objets  divers  et  de paniers à base de  branches de palmiers (Fabrication  d’objets  divers  à  base  de branches de palmiers)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة القطع من أغصان النخيل.",
         "content_fr":  "01-04-015 Artisan fabricant d’objets divers et de -Fabrication d’objets à base de paniers à base de branches de palmiers branche de palmier (Fabrication d’objets divers à base de branches de palmiers)",
         "legal_conditions":  "",
         "sort_order":  44,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-016",
@@ -577,12 +621,14 @@
         "activity_name_fr":  "Artisan fabricant d’objets d’arts en liége (Fabrication  d’objets d’arts en liége)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال صناعة القطع الفنية من الفلين.",
         "content_fr":  "01-04-016 Artisan fabricant d’objets d’arts en liége -Tous travaux de fabrication d’objet (Fabrication d’objets d’arts en liége) d’art en liége",
         "legal_conditions":  "",
         "sort_order":  45,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-017",
@@ -590,12 +636,14 @@
         "activity_name_fr":  "Artisan sculpteur sur bois de palmiers (sculpture sur bois de palmiers)",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال النحت على خشب النخيل.\n- صناعة التحف الصغيرة من النخيل.",
         "content_fr":  "01-04-017 Artisan sculpteur sur bois de palmiers -Tout travaux de sculpture sur bois (sculpture sur bois de palmiers) de palmier -fabrication de bibelots de palmier",
         "legal_conditions":  "",
         "sort_order":  46,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-04-018",
@@ -603,12 +651,14 @@
         "activity_name_fr":  "Artisan  fabricant   des  paillassons   pour l’huile d’olives",
         "field_code":  "01",
         "sector_code":  "04",
-        "content_ar":  "",
+        "content_ar":  "- صناعة ممسحات الأبواب والحصائر من نبات الحلفاء والرافيا.",
         "content_fr":  "01-04-018 Artisan fabricant des paillassons pour -Tous travaux de fabrication de l’huile d’olives paillassons à base d’alfa et de raphia 5-TRAVAIL DE LA LAINE ET PRODUITS ASSIMILES code Identification de la Profession Artisanale Contenu Activités et libellé de l’activité principale accessoires",
         "legal_conditions":  "",
         "sort_order":  47,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-001",
@@ -616,12 +666,14 @@
         "activity_name_fr":  "Artisan préparateur de laine. (Préparation de laine de tonte).",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال إعداد الصوف، بما في ذلك غسله وإزالة الشحوم واللانولين منه، وتمشيطه وتلبيده ومعالجته ضد العث.\nأنشطة إضافية:\n- بيع المواد الأولية المخصصة لصناعة المنتجات الصوفية.",
         "content_fr":  "01-05-001 Artisan préparateur de laine. - Tous travaux de préparation de la -Vente de (Préparation de laine de tonte). laine dont lavage, dégraissage, toutes dessuintage, peignage, cardage et matières traitement anti-mites premières destinées aux produits de la laine. 01-05- Artisan filateur de laine et fils -Fabrication de fils et filés en laine. -Vente de 002 (Filature de laine et fils). petits (*) outillages et accessoires destinés au travail de la laine.",
         "legal_conditions":  "",
         "sort_order":  48,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-002",
@@ -629,12 +681,15 @@
         "activity_name_fr":  "Artisan filateur de laine et fils (Filature de laine et fils).",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
-        "content_fr":  null,
+        "content_ar":  "- صناعة خيوط وغزول الصوف.\nأنشطة إضافية:\n- بيع الأدوات واللوازم الصغيرة المخصصة لأعمال الصوف.",
+        "content_fr":  "- Fabrication de fils et filés en laine.\n- Vente de petits outillages et accessoires destinés au travail de la laine.",
         "legal_conditions":  "",
         "sort_order":  49,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "missing_french_pdf_content"
+        "match_status":  "missing_french_pdf_content",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending",
+        "french_content_source":  "french_markdown"
     },
     {
         "activity_code":  "01-05-003",
@@ -642,12 +697,14 @@
         "activity_name_fr":  "Artisan teinturier traditionnel. (Teinturerie traditionnelle).",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- صباغة الألياف والخيوط والمنتجات النسيجية الأخرى وتجهيزها.\nأنشطة إضافية:\n- صباغة المنتجات النسيجية وترميم السجاد.",
         "content_fr":  "01-05-003 Artisan teinturier traditionnel. - Teintures et apprêts de fibres, fils -Teinture des (Teinturerie traditionnelle). et autres produits textiles. produits textile et restauration des tapis.",
         "legal_conditions":  "",
         "sort_order":  50,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-004",
@@ -655,12 +712,14 @@
         "activity_name_fr":  "Artisan fabricant de tapis traditionnel. (Fabrication de tapis traditionnel).",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- صناعة السجاد والبسط الصوفية.",
         "content_fr":  "01-05-004 Artisan fabricant de tapis traditionnel. - Fabrication de tapis et carpettes en (*) (Fabrication de tapis traditionnel). laine.",
         "legal_conditions":  "",
         "sort_order":  51,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-005",
@@ -668,12 +727,14 @@
         "activity_name_fr":  "Artisan tisserand. (Tissage)",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- نسج الأقمشة من الصوف أو وبر الإبل، خالصة أو ممزوجة، لاستخدامها في الملابس والمفروشات.\n- صناعة الأغطية والأقمشة الحريرية.\n- صناعة الملابس المنسوجة من الصوف أو وبر الإبل وغيرها من أوبار الحيوانات، مثل البرنوس والقشابية والحايك والفوطة والأوشحة واللفحات.\n- صناعة الستائر المنسوجة.\nأنشطة إضافية:\n- إعداد وبر الإبل.",
         "content_fr":  "01-05-005 Artisan tisserand. -Fabrication de tissus en laine et ou - Préparation (*) (Tissage) poils de chameaux pure où mélangée des poils de pour habillement et ameublement. chameaux. -Fabrication de couvertures - Fabrication de tissus en soie. - Fabrication de vêtements tissés en laines et poiles ou en poils de chameaux et d’autres poils d’animaux (burnous, kéchabias, haik, fouta, foulards, écharpes). - Fabrication de rideaux tissés.",
         "legal_conditions":  "",
         "sort_order":  52,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-006",
@@ -681,12 +742,14 @@
         "activity_name_fr":  "Artisan tricoteur (Tricotage manuel)",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال صناعة منتجات الحياكة اليدوية.\nأنشطة إضافية:\n- صناعة مشغولات الكروشيه والإبرة.",
         "content_fr":  "01-05-006 Artisan tricoteur -Tout travaux de fabrication Fabrication (Tricotage manuel) manuelle d’articles du tricot d’ouvrage au crochet et aiguille",
         "legal_conditions":  "",
         "sort_order":  53,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-05-007",
@@ -694,12 +757,14 @@
         "activity_name_fr":  "Artisan rembourreur de literie (rembourrage de literie)",
         "field_code":  "01",
         "sector_code":  "05",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال حشو وتنجيد أفرشة النوم.",
         "content_fr":  "01-05-007 Artisan rembourreur de literie -Tout travaux de rembourrage de (rembourrage de literie) literie. 06-TRAVAIL DES TISSUS OU TEXTILES code Identification de la Profession Artisanale Contenu Activités et libellé de l’activité principale accessoires",
         "legal_conditions":  "",
         "sort_order":  54,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-06-001",
@@ -707,12 +772,14 @@
         "activity_name_fr":  "Artisan brodeur sur tissus. (Broderie sur tissus).",
         "field_code":  "01",
         "sector_code":  "06",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال تطريز الأقمشة وصناعة القطع المطرزة.\nأنشطة إضافية:\n- صناعة الدانتيل ومشغولاته اليدوية.",
         "content_fr":  "01-06-001 Artisan brodeur sur tissus. - Tous travaux d’articles brodés et -Fabrication (Broderie sur tissus). travaux de broderie sur tissus. manuelle de dentelles et de petits ouvrages en dentelles.",
         "legal_conditions":  "",
         "sort_order":  55,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-06-002",
@@ -720,12 +787,14 @@
         "activity_name_fr":  "Artisan peintre sur tissus. (Peinture sur tissus).",
         "field_code":  "01",
         "sector_code":  "06",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الرسم الزخرفي اليدوي على الأقمشة.",
         "content_fr":  "01-06-002 Artisan peintre sur tissus. -Tous travaux manuels de peinture (Peinture sur tissus). décorative sur tissus",
         "legal_conditions":  "",
         "sort_order":  56,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-06-003",
@@ -733,12 +802,14 @@
         "activity_name_fr":  "Artisan      couturier      de      vêtements traditionnels.\n(Couturier de vêtements traditionnels)",
         "field_code":  "01",
         "sector_code":  "06",
-        "content_ar":  "",
+        "content_ar":  "- خياطة الملابس التقليدية من الأقمشة القطنية والصوفية والحرير ووبر الإبل.\n- تفصيل الأوشحة والشالات وتزيينها.\nأنشطة إضافية:\n- رتق الملابس وإصلاحها.",
         "content_fr":  "01-06-003 Artisan couturier de vêtements -Couturier de vêtements Raccommodage traditionnels. traditionnels à base de tissus, coton, de vêtements (Couturier de vêtements traditionnels) laine, poils de chameaux et soie -Confection et décoration des foulards et châles",
         "legal_conditions":  "",
         "sort_order":  57,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-06-004",
@@ -746,12 +817,14 @@
         "activity_name_fr":  "Artisan       fabricant       de       coiffures traditionnelles.\n(Fabrication              de              coiffures traditionnelles).",
         "field_code":  "01",
         "sector_code":  "06",
-        "content_ar":  "",
+        "content_ar":  "- صناعة أغطية الرأس التقليدية، مثل الشاشية والعمامة وأغطية الرأس النسائية.",
         "content_fr":  "01-06-004 Artisan fabricant de coiffures -Fabrication de coiffures traditionnelles. traditionnelles (chéchias, turbans, (Fabrication de coiffures coiffures féminines). traditionnelles). 07-TRAVAIL DU CUIR code Identification de la Profession Artisanale Contenu Activités et libellé de l’activité principale accessoires",
         "legal_conditions":  "",
         "sort_order":  58,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-001",
@@ -759,12 +832,14 @@
         "activity_name_fr":  "Artisan tanneur. (Tannerie traditionnelle).",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال دباغة الجلود وتحضيرها.\n- إنتاج الجلود المدبوغة والمحضرة لاستخدامات محددة.",
         "content_fr":  "01-07-001 Artisan tanneur. -Tous travaux de tannerie et de -Vente de laine (Tannerie traditionnelle). préparation de cuirs et peaux. et de poils - Production de toutes peaux tannées récupérés des et préparées à des utilisations peaux. spécifiques.",
         "legal_conditions":  "",
         "sort_order":  59,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-002",
@@ -772,12 +847,14 @@
         "activity_name_fr":  "Artisan maroquinier d’art. (Maroquinerie d’art).",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- صناعة مختلف المنتجات الجلدية التقليدية، مثل الحقائب والمحافظ وعلب الحفظ والوسائد المنخفضة والصناديق والأحزمة ومستلزمات المكتب والسفر والصيد.\nأنشطة إضافية:\n- إصلاح المنتجات الجلدية.",
         "content_fr":  "01-07-002 Artisan maroquinier d’art. - Fabrication de tous articles de -Réparation (*) (Maroquinerie d’art). maroquinerie traditionnelle, sacs, d’articles de sacoches, portes feuilles, porte maroquinerie. monnaie, étuis ouvragés, poufs, coffrets, ceintures, articles de bureau, de voyage et accessoires de chasse en cuir .",
         "legal_conditions":  "",
         "sort_order":  60,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-003",
@@ -785,12 +862,14 @@
         "activity_name_fr":  "Artisan bourrelier sellier. (Bourrellerie- Sellerie)",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- صناعة لوازم عدة الحيوانات.\n- صناعة سروج الخيل.\nأنشطة إضافية:\n- إصلاح لوازم السروج واللجام.",
         "content_fr":  "01-07-003 Artisan bourrelier sellier. - Fabrication d’harnachement pour -Réparation (Bourrellerie- Sellerie) animaux d’articles de -Fabrication de selles pour chevaux bourrellerie sellerie.",
         "legal_conditions":  "",
         "sort_order":  61,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-004",
@@ -798,12 +877,14 @@
         "activity_name_fr":  "Artisan brodeur sur cuir. (Broderie sur cuir).",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ أعمال التطريز على الجلد.",
         "content_fr":  "01-07-004 Artisan brodeur sur cuir. -Travaux de broderie sur cuir (Broderie sur cuir).",
         "legal_conditions":  "",
         "sort_order":  62,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-005",
@@ -811,12 +892,14 @@
         "activity_name_fr":  "Artisan babouchier bottier. (Articles chaussants traditionnels).",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأحذية حسب الطلب والأحذية التقليدية، مثل الأحذية الطويلة والخفاف والصنادل والبلغة.\nأنشطة إضافية:\n- إصلاح الأحذية.",
         "content_fr":  "01-07-005 Artisan babouchier bottier. -Fabrication de chaussures sur -Réparation de (Articles chaussants traditionnels). mesure et d’articles chaussants tous articles traditionnels (bottes, mules, chaussants. sandales, chaussures babouches)",
         "legal_conditions":  "",
         "sort_order":  63,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-07-006",
@@ -824,12 +907,14 @@
         "activity_name_fr":  "Artisan relieur et doreur d’art. (Reliure et dorure d’art).",
         "field_code":  "01",
         "sector_code":  "07",
-        "content_ar":  "",
+        "content_ar":  "- تجليد الكتب والمصنفات والألبومات والسجلات وتذهيبها.\n- ترميم المخطوطات القديمة والكتب العتيقة.",
         "content_fr":  "01-07-006 Artisan relieur et doreur d’art. -Travaux de reliure et dorure de (Reliure et dorure d’art). livres, ouvrages, albums, registres -Restauration d’anciens manuscrits et vieux ouvrages. 08-TRAVAIL DES MATERIAUX DIVERS code Identification de la Profession Contenu Activités Artisanale et libellé de l’activité accessoires principale",
         "legal_conditions":  "",
         "sort_order":  64,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-001",
@@ -837,12 +922,14 @@
         "activity_name_fr":  "Artisan  fabricant  de  fleurs,  fruits  et d’animaux artificiels.\n(Fabrication    de    fleurs,    fruits    et animaux artificiels).",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الأزهار والفواكه والحيوانات الاصطناعية من الأقمشة والبلاستيك ومواد أخرى، لتزيين الملابس والديكور الداخلي.",
         "content_fr":  "01-08-001 Artisan fabricant de fleurs, fruits et -Fabrication de fleurs, fruits et d’animaux artificiels. animaux artificiels en tissus, (Fabrication de fleurs, fruits et plastiques et autres matières destinées animaux artificiels). à la décoration de vêtements et à l’ornementation d’intérieur.",
         "legal_conditions":  "",
         "sort_order":  65,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-002",
@@ -850,12 +937,14 @@
         "activity_name_fr":  "Artisan bimbelotier. (Bimbeloterie).",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- صناعة مختلف القطع الزخرفية والتحف الصغيرة من مواد متعددة، مثل الرخام والمعادن والأبنوس والعاج والبرونز والعظم والخزف والأصداف، وغيرها من القطع الفنية المخصصة للزينة.",
         "content_fr":  "01-08-002 Artisan bimbelotier. -Fabrication de tous articles (Bimbeloterie). d’ornementation et petits objets de décoration en toutes matières (marbre, métal, ébène, ivoire, bronze, os, céramique coquillage etc…) et tout autre objet d’art destiné à la décoration.",
         "legal_conditions":  "",
         "sort_order":  66,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-003",
@@ -863,12 +952,14 @@
         "activity_name_fr":  "Artisan  fabricant  d’objets  à  base  de coquillage\n(Fabrication    d’objets    à    base    de coquillage)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال صناعة القطع من الأصداف البحرية.",
         "content_fr":  "01-08-003 Artisan fabricant d’objets à base de -Tous travaux de fabrication à base coquillage de coquillage (Fabrication d’objets à base de coquillage)",
         "legal_conditions":  "",
         "sort_order":  67,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-004",
@@ -876,12 +967,14 @@
         "activity_name_fr":  "Artisan empailleur naturaliste. (Taxidermie)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال تحنيط الحيوانات وحشوها.\nأنشطة إضافية:\n- حفظ الحيوانات المحنطة وترميمها.",
         "content_fr":  "01-08-004 Artisan empailleur naturaliste. -Tous travaux de naturalisation des -Tous travaux de (Taxidermie) animaux et d’empaillage. conservation et de remise en état . -Vente des animaux et d’empaillage",
         "legal_conditions":  "",
         "sort_order":  68,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-005",
@@ -889,12 +982,14 @@
         "activity_name_fr":  "Artisan boyaudier. (Boyauderie)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- معالجة الأمعاء وإصلاحها لاستخدامات غير غذائية، مثل صناعة أوتار الكمان والقيثارات ومضارب التنس.",
         "content_fr":  "01-08-005 Artisan boyaudier. -Traitement et réparation de boyaux (Boyauderie) destinés à un usage non alimentaire (cordes de boyaux pour violons, guitares, raquettes de tennis etc…).",
         "legal_conditions":  "",
         "sort_order":  69,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-006",
@@ -902,12 +997,14 @@
         "activity_name_fr":  "Artisan dessinateur décorateur (dessin et décoration)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الرسم والزخرفة.\nأنشطة إضافية:\n- بيع اللوحات الفنية.",
         "content_fr":  "01-08-006 Artisan dessinateur décorateur -Tous travaux du dessin et -Vente des (dessin et décoration) décoration tableaux artistiques",
         "legal_conditions":  "",
         "sort_order":  70,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-007",
@@ -915,12 +1012,14 @@
         "activity_name_fr":  "Artisan calligraphe (calligraphie)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الخط، مثل إعداد المطويات واللوحات واللافتات وغيرها.",
         "content_fr":  "01-08-007 Artisan calligraphe -Tous travaux de calligraphie (calligraphie) (brochure,Panneaux,bandoroles…etc.)",
         "legal_conditions":  "",
         "sort_order":  71,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-008",
@@ -928,12 +1027,14 @@
         "activity_name_fr":  "Artisan     fabricant traditionnelles (Fabrication   des traditionnelles)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الخيم التقليدية من الصوف الممزوج بأوبار الحيوانات.",
         "content_fr":  "01-08-008 Artisan fabricant des kheimas -Fabrication des kheimas traditionnelles traditionnelles à base de laine mélangé (Fabrication des kheimas aux poiles d’animaux. traditionnelles)",
         "legal_conditions":  "",
         "sort_order":  72,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-009",
@@ -941,12 +1042,14 @@
         "activity_name_fr":  "Artisan  fabricant  de  savon  à  base  de pâte d’olives pressées",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الصابون من عجينة الزيتون المعصور.",
         "content_fr":  "01-08-009 Artisan fabricant de savon à base de -Fabrication du savon à base de pâte pâte d’olives pressées d’olives pressé",
         "legal_conditions":  "",
         "sort_order":  73,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-010",
@@ -954,12 +1057,14 @@
         "activity_name_fr":  "Artisan   puisatier (forage de puits)",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- حفر الآبار المائية بالطرق التقليدية.\n- صيانة الآبار وقنوات المياه وتنظيفها.\nأنشطة إضافية:\n- بناء الآبار.",
         "content_fr":  "01-08-010 Artisan puisatier -Forage artisanal de puits d’eau -Construction des (forage de puits) -Entretien et nettoyage des puits et puits canalisation d’eau",
         "legal_conditions":  "",
         "sort_order":  74,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "01-08-011",
@@ -967,12 +1072,14 @@
         "activity_name_fr":  "Artisan restaurateur d’ouvrages d’art",
         "field_code":  "01",
         "sector_code":  "08",
-        "content_ar":  "",
+        "content_ar":  "- ترميم القطع الفنية، مثل الأبواب والنوافذ والفسيفساء والأرضيات والجدران والأسقف وغيرها.",
         "content_fr":  "01-08-011 Artisan restaurateur d’ouvrages d’art Restauration d’ouvrages d’art (porte, fenêtre, mosaïque, dallage, murs, plafonds, …) II L’ARTISANAT DE PRODUCTION DE BIENS 09-ACTIVITES D’ARTISANAT DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION LIEES AU SECTEUR DES MINES ET CARRIERES. 10- ACTIVITES D’ARTISANAT DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION CONCERNANT LES SECTEURS MECANIQUES ET ELECTRIQUES. 11-ACTIVITES D’ARTISANAT DE PRODUCTION ET DE TRANSFORMATION LIEES AU SECTEUR DE LA METALLURGIE. 12- ACTIVITES D’ARTISANAT DE PRODUCTION ET DE FABRICATION OU DE TRANSFORMATION LIEES A L’ALIMENTATION. 13- ACTIVITES ARTISANALES DE PRODUCTION ET DE TRANSFORMATION LIEES AU SECTEUR DE TEXTILES ET DES CUIRS. 14- ACTIVITES ARTISANALES DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION LIEES AU SECTEUR DU BOIS, DE L’AMEUBLEMENT, DE LA QUINCAILLERIE ET ARTICLES MENAGERES. 15- ACTIVITES ARTISANALES DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION LIEES AU SECTEUR DES TRAVAUX PUBLICS, DU BATIMENT ET DES MATERIAUX DE CONSTRUCTIONS. 16- ACTIVITES ARTISANALES DE PRODUCTION DE BIENS LIEES AU SECTEUR DE LA BIJOUTERIE. 17- ACTIVITES ARTISANALES DE PRODUCTION DE BIENS DIVERS. 09-ACTIVITES ARTISANALES DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION LIEES AU SECTEUR DES MINES ET CARRIERES code Identification de la Profession Contenu Activités Artisanale et libellé de l’activité accessoires principale",
         "legal_conditions":  "",
         "sort_order":  75,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-001",
@@ -980,12 +1087,14 @@
         "activity_name_fr":  "Artisan carrier.\n(Exploitation de carrières de pierres).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استغلال مقالع أحجار البناء المقطوعة لأغراض البناء والصناعة.\n- تكسير الأحجار وصناعة الحصى وغيرها.",
         "content_fr":  "02-09-001 Artisan carrier. -Exploitation de carrières de pierre de (*) (Exploitation de carrières de pierres). taille pour la construction et l’industrie. -Concasse de pierres, fabrication de graviers etc...)",
         "legal_conditions":  "",
         "sort_order":  76,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-002",
@@ -993,12 +1102,14 @@
         "activity_name_fr":  "Artisan exploitant de sablières. (exploitation de sablières).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج الرمل وتحضيره.\n- استخراج المواد الرسوبية، مثل الرمال الصناعية ورمال البناء والحصى والأحجار الصغيرة والحصى النهرية وغيرها.",
         "content_fr":  "02-09-002 Artisan exploitant de sablières. -Extraction et préparation de sable. (*) (exploitation de sablières). -Extraction de matériaux alluvionnaires (sables industriels, de construction, graviers, cailloux, galets alluvionnaires etc…)",
         "legal_conditions":  "",
         "sort_order":  77,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-003",
@@ -1006,12 +1117,14 @@
         "activity_name_fr":  "Artisan préparateur de gypse. (Extraction et préparation de gypse).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج الجبس وطحنه وإجراء المعالجات الأخرى عليه.",
         "content_fr":  "02-09-003 Artisan préparateur de gypse. -Extraction, broyage et autres (*) (Extraction et préparation de gypse). traitements du gypse.",
         "legal_conditions":  "",
         "sort_order":  78,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-004",
@@ -1019,12 +1132,14 @@
         "activity_name_fr":  "Artisan préparateur de pierres à chaux. (Extraction  et  préparation  de  pierres  à chaux).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج حجر الجير وطحنه وإجراء المعالجات الأخرى عليه.",
         "content_fr":  "02-09-004 Artisan préparateur de pierres à chaux. -Extraction broyage et autres (*) (Extraction et préparation de pierres à traitements de la pierre à chaux. chaux).",
         "legal_conditions":  "",
         "sort_order":  79,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-005",
@@ -1032,12 +1147,14 @@
         "activity_name_fr":  "Artisan exploitant de carrières d’argile. (Exploitation  de  carrières  d’argiles  ou de  boue).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج الطين والصلصال، بما في ذلك طين الخزف المعروف بالكاولين والطين الحراري المستخدم في صناعة منتجات الفخار.",
         "content_fr":  "02-09-005 Artisan exploitant de carrières d’argile. -Extraction d’argile de terre à (*) (Exploitation de carrières d’argiles ou céramique (kaolin), de terre de boue). rétractaire servant à la fabrication de produits de la poterie.",
         "legal_conditions":  "",
         "sort_order":  80,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-006",
@@ -1045,12 +1162,14 @@
         "activity_name_fr":  "Artisan   préparateur   de   produits   de carrières divers.\n(Extraction  et  préparation  de  produits carrières   diverses   non   destinés   aux matériaux de construction).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج وتحضير الحجر الجيري والدولوميت والطباشير والمواد الكاشطة الطبيعية، مثل حجر الخفاف والكوروند، لاستخدامات غير مواد البناء.",
         "content_fr":  "02-09-006 Artisan préparateur de produits de -Extraction et préparation de (*) carrières divers. calcaires, dolmies, craies, abrasifs (Extraction et préparation de produits naturels tels que la pierre ponce et le carrières diverses non destinés aux corindon etc…destinés à des matériaux de construction). utilisations autres que les matériaux de construction.",
         "legal_conditions":  "",
         "sort_order":  81,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-007",
@@ -1058,12 +1177,14 @@
         "activity_name_fr":  "Artisan  préparateur de sel de potasse. (Extraction   et   préparation   de   sel   de potasse).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج ملح البوتاس وتحضيره.",
         "content_fr":  "02-09-007 Artisan préparateur de sel de potasse. -Extraction et préparation de sel de (*) (Extraction et préparation de sel de potasse. potasse).",
         "legal_conditions":  "",
         "sort_order":  82,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-008",
@@ -1071,12 +1192,14 @@
         "activity_name_fr":  "Artisan préparateur de sels. (Extraction et  préparation de sels).",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- استخراج الملح الصخري.\n- استخراج الملح بتبخير المياه في الملاحات.",
         "content_fr":  "02-09-008 Artisan préparateur de sels. - Extraction du sel gemme. (Extraction et préparation de sels). -Extraction du sel par évaporation (*) dans les marais salants. - Broyage, tirage et raffinage du sel en vue de l’usage domestique et industriel.",
         "legal_conditions":  "",
         "sort_order":  83,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-009",
@@ -1084,12 +1207,14 @@
         "activity_name_fr":  "Artisan   préparateur   d’asphalte   et   de goudron\n(Préparation d’asphalte et de goudron)",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- تحضير الإسفلت والقار الطبيعي.",
         "content_fr":  "02-09-009 Artisan préparateur d’asphalte et de -Préparation d’asphalte et de goudron goudron naturel (Préparation d’asphalte et de goudron)",
         "legal_conditions":  "",
         "sort_order":  84,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-09-010",
@@ -1097,12 +1222,14 @@
         "activity_name_fr":  "Artisan écorcheur\n(Fabrication de matière abrasive)",
         "field_code":  "02",
         "sector_code":  "09",
-        "content_ar":  "",
+        "content_ar":  "- صناعة مواد الكشط باستخدام مواد كاشطة طبيعية أو محضرة على شكل مسحوق أو حبيبات.",
         "content_fr":  "02-09-010 Artisan écorcheur -Fabrication de matière de grattage (Fabrication de matière abrasive) avec abrasif naturel ou préparé sous forme de poudre ou de grain 10-ACTIVITES ARTISANALES DE PRODUCTION, DE FABRICATION OU DE TRANSFORMATION INTERESSANT LES SECTEURS MECANIQUES ET ELECTRIQUES code Identification de la Profession Contenu Activités Artisanale et libellé de l’activité accessoires principale",
         "legal_conditions":  "",
         "sort_order":  85,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-10-001",
@@ -1149,12 +1276,14 @@
         "activity_name_fr":  "Artisan fabricant de roulements. (Fabrication de roulements).",
         "field_code":  "02",
         "sector_code":  "10",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المحامل وحوامل الدفع وأجزائها وقطعها، مثل محامل الكرات والإبر والبكرات وغيرها.",
         "content_fr":  "02-10-004 Artisan fabricant de roulements. - Fabrication de roulements de butées (*) (Fabrication de roulements). et leurs parties et pièces (roulements à billes, à aiguilles et rouleaux etc…)",
         "legal_conditions":  "",
         "sort_order":  89,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-10-005",
@@ -1162,12 +1291,14 @@
         "activity_name_fr":  "Artisan     fabricant     de     chaînes     et chaînettes\n(Fabrication de chaînes et chaînette)",
         "field_code":  "02",
         "sector_code":  "10",
-        "content_ar":  "",
+        "content_ar":  "- صناعة السلاسل والسلاسل الصغيرة آلياً.\n- صناعة السلاسل ذات الحلقات الملحومة.",
         "content_fr":  "02-10-005 Artisan fabricant de chaînes et -Fabrication mécanique de chaînes et chaînettes chaînettes (Fabrication de chaînes et chaînette) -Fabrication de chaînes avec des anneaux soudées",
         "legal_conditions":  "",
         "sort_order":  90,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-10-006",
@@ -1266,12 +1397,14 @@
         "activity_name_fr":  "Artisan ferronnier\n(Ferronnerie et menuiserie métallique)",
         "field_code":  "02",
         "sector_code":  "11",
-        "content_ar":  "",
+        "content_ar":  "- صناعة التجهيزات والقطع الحديدية وأعمال الحدادة.\nأنشطة إضافية:\n- إصلاح التجهيزات.",
         "content_fr":  "02-11-007 Artisan ferronnier -Fabrication de ferrures et d’articles Réparation des (*) (Ferronnerie et menuiserie métallique) de ferronnerie et ouvrages de équipements menuiserie métallique (portes, des airs des fenêtres, rideaux, panneaux de jeux publicité et façades, fermetures métalliques etc…)",
         "legal_conditions":  "",
         "sort_order":  98,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-11-008",
@@ -1630,12 +1763,14 @@
         "activity_name_fr":  "Artisan      préparateur      de      produits alimentaires à base de viande. (Préparation  de  produits  alimentaires  à base de viande)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المواد الغذائية من اللحوم الحمراء والبيضاء، مثل الكاشير والفطائر ومنتجات لحم البقر وغيرها.",
         "content_fr":  "02-12-022 Artisan préparateur de produits -Fabrication de denrées alimentaires à base de viande. alimentaire à base de viande (Préparation de produits alimentaires à rouge et blanche (cachère, pâtés, base de viande) cornet de boeuf,…)",
         "legal_conditions":  "",
         "sort_order":  126,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-023",
@@ -1643,12 +1778,14 @@
         "activity_name_fr":  "Artisan   conservateur   de   poissons   et produits d’aquacultures\n(Conservation  de  poisson  et  produits d’aquaculture)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- جميع الأنشطة المتعلقة بحفظ مختلف أنواع الأسماك ومنتجات تربية المائيات المخصصة للاستهلاك الغذائي.",
         "content_fr":  "02-12-023 Artisan conservateur de poissons et -Toute activité relative à la produits d’aquacultures conservation de différent genre de poissons et produits (Conservation de poisson et produits d’aquaculture destinés à l’usage d’aquaculture) alimentaire.",
         "legal_conditions":  "",
         "sort_order":  127,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-024",
@@ -1656,12 +1793,14 @@
         "activity_name_fr":  "Artisan fabricant de confiture (Fabrication de confiture)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- صناعة المربى وتعبئته.",
         "content_fr":  "02-12-024 Artisan fabricant de confiture -Fabrication et conditionnement (Fabrication de confiture) de confiture",
         "legal_conditions":  "",
         "sort_order":  128,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-025",
@@ -1669,12 +1808,14 @@
         "activity_name_fr":  "Artisan   fabricant   de   miel     artificiel (Fabrication  de assila )\n(assila)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- صناعة العسل الاصطناعي وتعبئته، المعروف باسم العسيلة.",
         "content_fr":  "02-12-025 Artisan fabricant de miel artificiel -Fabrication et conditionnement . (assila) de miel artificiel (AASSILA) (Fabrication de assila )",
         "legal_conditions":  "",
         "sort_order":  129,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-026",
@@ -1682,12 +1823,14 @@
         "activity_name_fr":  "Artisan  fabricant  de  jus  de  fruits  et légumes\n(Fabrication  de jus de fruits)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- صناعة عصائر الفواكه والخضروات وتعبئتها.",
         "content_fr":  "02-12-026 Artisan fabricant de jus de fruits et -Fabrication et conditionnement légumes de jus de fruits et de légumes. (Fabrication de jus de fruits)",
         "legal_conditions":  "",
         "sort_order":  130,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-027",
@@ -1695,12 +1838,14 @@
         "activity_name_fr":  "Artisan fabricant de vinaigre et eau de fleur d’oranger.\n(Fabrication  de vinaigre et eau de fleur d’oranger)",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- صناعة الخل وماء زهر البرتقال.",
         "content_fr":  "02-12-027 Artisan fabricant de vinaigre et eau de -Fabrication de vinaigre et eau de fleur d’oranger. fleur d’oranger (Fabrication de vinaigre et eau de fleur d’oranger)",
         "legal_conditions":  "",
         "sort_order":  131,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-12-028",
@@ -1708,12 +1853,14 @@
         "activity_name_fr":  "Artisan préparateur et conditionneur  de cocktail de fruits sec ou miel",
         "field_code":  "02",
         "sector_code":  "12",
-        "content_ar":  "",
+        "content_ar":  "- تحضير خليط الفواكه المجففة والعسل وتعبئته، المعروف باسم العقدة.\nأنشطة إضافية:\n- تحضير التين المحفوظ في زيت الزيتون.",
         "content_fr":  "02-12-028 Artisan préparateur et conditionneur de -Préparation et conditionnement -Préparation de cocktail de fruits sec ou miel de cocktail de fruits sec et miel figues conditionnées (AKDA) dans l’huile d’olive 13-ACTIVITES ARTISANALES DE PRODUCTION ET DE TRANSFORMATION LIEES AU SECTEUR DES TEXTILES ET CUIRS code Identification de la Profession Contenu Activités Artisanale et libellé de l’activité accessoires principale",
         "legal_conditions":  "",
         "sort_order":  132,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-13-001",
@@ -1851,12 +1998,14 @@
         "activity_name_fr":  "Artisan pelletier. (Pelleterie).",
         "field_code":  "02",
         "sector_code":  "13",
-        "content_ar":  "",
+        "content_ar":  "- تحضير ومعالجة الجلود وصناعة منتجات من فراء الحيوانات.",
         "content_fr":  "02-13-011 Artisan pelletier. -Préparation et traitement des peaux (*) (Pelleterie). et confection d’articles en fourrures.",
         "legal_conditions":  "",
         "sort_order":  143,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "arabic_markdown",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "02-13-012",
@@ -2099,11 +2248,12 @@
         "field_code":  "02",
         "sector_code":  "14",
         "content_ar":  "صناعة المفارش و الأسرة غير معدنية .\nصـناعة أفرشـة الأسـرة و الوسـائد المملـوءة بالصـوف أو الإسفنج أو مواد أخرى .\nصناعة افرشة الأسرة و الوسائد ذات النوابض المعدنية .\nالتصليح .",
-        "content_fr":  null,
+        "content_fr":  "- Fabrication de sommiers non métalliques.\n- Fabrication de matelas et coussins rembourrés avec de la laine, de la mousse ou toute autre matière.\n- Fabrication de matelas et de coussins à ressorts métalliques.",
         "legal_conditions":  "",
         "sort_order":  162,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "missing_french_pdf_content"
+        "match_status":  "missing_french_pdf_content",
+        "french_content_source":  "french_markdown"
     },
     {
         "activity_code":  "02-14-014",
@@ -2502,11 +2652,12 @@
         "field_code":  "02",
         "sector_code":  "17",
         "content_ar":  "صناعة منتجات الخزف الصحي المستعملـة في البيـوت للمراحض و المغاسل .\nبيع الأسمنت الأبيض .\nبيع الغراء الخزفي .",
-        "content_fr":  null,
+        "content_fr":  "- Fabrication de céramique sanitaire utilisée dans les toilettes, douches et bains.",
         "legal_conditions":  "",
         "sort_order":  193,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "missing_french_pdf_content"
+        "match_status":  "missing_french_pdf_content",
+        "french_content_source":  "french_markdown"
     },
     {
         "activity_code":  "02-17-007",
@@ -3632,12 +3783,14 @@
         "activity_name_fr":  "Artisan  réparateur  d’équipements de refroidissement\n(réparation       d’équipements   de refroidissement",
         "field_code":  "03",
         "sector_code":  "19",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال إصلاح وصيانة أجهزة التبريد، وغرف التبريد، والثلاجات، وخزائن وواجهات التبريد وغيرها.",
         "content_fr":  "03-19-054 Artisan réparateur d’équipements -Tous travaux de réparation et d’entretien de refroidissement des équipements de refroidissement, chambres froides, réfrigérateur, armoire, et (réparation d’équipements de refroidissement comptoir de refroidissement….etc",
         "legal_conditions":  "",
         "sort_order":  280,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "arabic_markdown",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "03-19-055",
@@ -3814,12 +3967,14 @@
         "activity_name_fr":  "Artisan terrassier (Terrasserie)",
         "field_code":  "03",
         "sector_code":  "21",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ الأشغال البسيطة لحفر الأرض وتسويتها وإزالة نواتج الحفر وردمها.",
         "content_fr":  "03-21-005 Artisan terrassier -Tout petits travaux de fouille, de (Terrasserie) nivelage, déblaiement et de remblai effectués sur un terrain.",
         "legal_conditions":  "",
         "sort_order":  294,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "arabic_markdown",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "03-21-006",
@@ -3918,12 +4073,14 @@
         "activity_name_fr":  "Artisan peintre en bâtiment (Peintre en bâtiment)",
         "field_code":  "03",
         "sector_code":  "21",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الطلاء والدهان في المباني.\nأنشطة إضافية:\n- تركيب ورق الجدران.",
         "content_fr":  "03-21-013 Artisan peintre en bâtiment -Tous travaux de peinture en Pose de (Peintre en bâtiment) bâtiments. papiers peint",
         "legal_conditions":  "",
         "sort_order":  302,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "03-21-014",
@@ -4256,12 +4413,14 @@
         "activity_name_fr":  "Artisan typographe (Typographie)",
         "field_code":  "03",
         "sector_code":  "24",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال الطباعة وإعادة النسخ بالطباعة، بما في ذلك التركيب اليدوي والطباعة.",
         "content_fr":  "03-24-002 Artisan typographe -Tous travaux de typographie ou de (Typographie) reproduction par impression. (composition manuelle et impression)",
         "legal_conditions":  "",
         "sort_order":  328,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "arabic_markdown",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "03-24-003",
@@ -4308,12 +4467,14 @@
         "activity_name_fr":  "Artisan graveur en imprimerie.  (Gravure en imprimerie)",
         "field_code":  "03",
         "sector_code":  "24",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال النقش على المطاط ومواد أخرى يدوياً أو كيميائياً.",
         "content_fr":  "03-24-006 Artisan graveur en imprimerie. -Tous travaux de gravures sur (Gravure en imprimerie) caoutchouc et autres matières, effectuées manuellement ou chimiquement.",
         "legal_conditions":  "",
         "sort_order":  332,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "arabic_markdown",
+        "content_ar_review_status":  "pending"
     },
     {
         "activity_code":  "03-24-007",
@@ -4386,11 +4547,13 @@
         "activity_name_fr":  "Artisan      installateur      des      réseaux informatiques\n(Installation des réseaux informatiques.)",
         "field_code":  "03",
         "sector_code":  "24",
-        "content_ar":  "",
+        "content_ar":  "- تنفيذ جميع أعمال تركيب شبكات المعلوماتية الخارجية والداخلية.",
         "content_fr":  "03-24-012 Artisan installateur des réseaux -tous travaux d’installation de réseau informatiques d’informatique externe et interne (Installation des réseaux informatiques.)",
         "legal_conditions":  "",
         "sort_order":  338,
         "source_ref":  "workbook:القائمة بالعربية; French PDF matched by code",
-        "match_status":  "french_pdf_matched"
+        "match_status":  "french_pdf_matched",
+        "content_ar_source":  "french_translation",
+        "content_ar_review_status":  "pending"
     }
 ]
