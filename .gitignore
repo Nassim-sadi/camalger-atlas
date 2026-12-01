@@ -1,0 +1,5 @@
+# Local WordPress packages and editor/OS files
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
