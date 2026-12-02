@@ -2,7 +2,7 @@
 /**
  * Plugin Name: CAM Crafts Atlas
  * Description: Editable artisan activity directory with import and a public search endpoint.
- * Version: 1.4.0
+ * Version: 1.5.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: cam-crafts-atlas
@@ -12,7 +12,7 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
-define('CAM_CRAFTS_ATLAS_VERSION', '1.4.0');
+define('CAM_CRAFTS_ATLAS_VERSION', '1.5.0');
 define('CAM_CRAFTS_ATLAS_POST_TYPE', 'cam_activity');
 define('CAM_CRAFTS_ATLAS_META_PREFIX', '_cam_');
 define('CAM_CRAFTS_ATLAS_IMPORT_SOURCE', 'workbook:القائمة بالعربية; French PDF matched by code');
@@ -42,10 +42,14 @@ function cam_crafts_atlas_register_post_type() {
 	$meta = [
 		'activity_code'   => 'string',
 		'activity_name_fr'=> 'string',
+		'activity_name_en'=> 'string',
 		'field_code'      => 'string',
 		'sector_code'     => 'string',
 		'branch_field'    => 'string',
 		'content_fr'      => 'string',
+		'content_en'      => 'string',
+		'english_translation_source' => 'string',
+		'english_translation_review_status' => 'string',
 		'content_ar_source' => 'string',
 		'content_ar_review_status' => 'string',
 		'french_content_source' => 'string',
@@ -82,10 +86,13 @@ function cam_crafts_atlas_render_meta_box(WP_Post $post) {
 	$fields = [
 		'activity_code'    => ['رمز النشاط', 'text'],
 		'activity_name_fr' => ['اسم النشاط بالفرنسية', 'text'],
+		'activity_name_en' => ['Activity name in English', 'text'],
 		'field_code'       => ['رمز المجال', 'text'],
 		'sector_code'      => ['رمز القطاع', 'text'],
 		'branch_field'     => ['الشعبة / المجال', 'text'],
 		'content_fr'       => ['الوصف بالفرنسية', 'textarea'],
+		'content_en'       => ['Activity description in English', 'textarea'],
+		'english_translation_review_status' => ['English translation review status', 'select'],
 		'legal_conditions' => ['الشروط القانونية والتنظيمية', 'textarea'],
 		'sort_order'       => ['ترتيب العرض', 'number'],
 	];
@@ -94,7 +101,14 @@ function cam_crafts_atlas_render_meta_box(WP_Post $post) {
 		$value = get_post_meta($post->ID, CAM_CRAFTS_ATLAS_META_PREFIX . $key, true);
 		$id = 'cam_atlas_' . $key;
 		echo '<p><label for="' . esc_attr($id) . '"><strong>' . esc_html($definition[0]) . '</strong></label><br>';
-		if ($definition[1] === 'textarea') {
+		if ($definition[1] === 'select') {
+			$status = get_post_meta($post->ID, CAM_CRAFTS_ATLAS_META_PREFIX . $key, true);
+			echo '<select class="widefat" id="' . esc_attr($id) . '" name="' . esc_attr('cam_atlas_' . $key) . '">';
+			foreach (['pending' => 'Pending review', 'reviewed' => 'Reviewed'] as $option => $label) {
+				echo '<option value="' . esc_attr($option) . '"' . selected($status, $option, false) . '>' . esc_html($label) . '</option>';
+			}
+			echo '</select>';
+		} elseif ($definition[1] === 'textarea') {
 			echo '<textarea class="widefat" rows="4" id="' . esc_attr($id) . '" name="' . esc_attr($id) . '">' . esc_textarea($value) . '</textarea>';
 		} else {
 			echo '<input class="widefat" type="' . esc_attr($definition[1]) . '" id="' . esc_attr($id) . '" name="' . esc_attr($id) . '" value="' . esc_attr($value) . '"' . ($definition[1] === 'number' ? ' min="0" step="1"' : '') . '>';
@@ -102,6 +116,10 @@ function cam_crafts_atlas_render_meta_box(WP_Post $post) {
 		echo '</p>';
 	}
 	echo '<p class="description">يُكتب الوصف العربي في محرر المحتوى أعلاه. لا تُدخل شروطاً قانونية غير مؤكدة.</p>';
+	$en_review = get_post_meta($post->ID, CAM_CRAFTS_ATLAS_META_PREFIX . 'english_translation_review_status', true);
+	if ($en_review === 'pending') {
+		echo '<p class="notice notice-warning inline"><strong>English name and description are machine translated and pending editorial review.</strong></p>';
+	}
 	$ar_source = get_post_meta($post->ID, CAM_CRAFTS_ATLAS_META_PREFIX . 'content_ar_source', true);
 	if ($ar_source === 'french_translation') {
 		echo '<p class="notice notice-warning inline"><strong>الوصف العربي مترجم عن الفرنسية ويحتاج إلى مراجعة تحريرية.</strong></p>';
@@ -123,7 +141,7 @@ function cam_crafts_atlas_save_meta($post_id) {
 		return;
 	}
 
-	$text_fields = ['activity_code', 'activity_name_fr', 'field_code', 'sector_code', 'branch_field', 'content_fr', 'legal_conditions'];
+	$text_fields = ['activity_code', 'activity_name_fr', 'activity_name_en', 'field_code', 'sector_code', 'branch_field', 'content_fr', 'content_en', 'legal_conditions'];
 	foreach ($text_fields as $key) {
 		$input = 'cam_atlas_' . $key;
 		if (!isset($_POST[$input])) {
@@ -140,6 +158,12 @@ function cam_crafts_atlas_save_meta($post_id) {
 	}
 	if (isset($_POST['cam_atlas_sort_order'])) {
 		update_post_meta($post_id, CAM_CRAFTS_ATLAS_META_PREFIX . 'sort_order', absint(wp_unslash($_POST['cam_atlas_sort_order'])));
+	}
+	if (isset($_POST['cam_atlas_english_translation_review_status'])) {
+		$status = sanitize_key(wp_unslash($_POST['cam_atlas_english_translation_review_status']));
+		if (in_array($status, ['pending', 'reviewed'], true)) {
+			update_post_meta($post_id, CAM_CRAFTS_ATLAS_META_PREFIX . 'english_translation_review_status', $status);
+		}
 	}
 }
 
@@ -526,7 +550,7 @@ function cam_crafts_atlas_import_one($row, &$job) {
 		$job['errors'][] = 'تعذر استيراد الرمز ' . $code . ': ' . $post_id->get_error_message();
 		return;
 	}
-	$keys = ['activity_code', 'activity_name_fr', 'content_fr', 'legal_conditions', 'sort_order', 'source_ref', 'match_status', 'content_ar_source', 'content_ar_review_status', 'french_content_source'];
+	$keys = ['activity_code', 'activity_name_fr', 'activity_name_en', 'content_fr', 'content_en', 'english_translation_source', 'english_translation_review_status', 'legal_conditions', 'sort_order', 'source_ref', 'match_status', 'content_ar_source', 'content_ar_review_status', 'french_content_source'];
 	foreach ($keys as $key) {
 		if (array_key_exists($key, $row)) {
 			$value = $key === 'sort_order' ? absint($row[$key]) : sanitize_textarea_field((string) ($row[$key] ?? ''));
@@ -558,8 +582,12 @@ function cam_crafts_atlas_backfill_activity($post_id, $row, $code_parts) {
 		'field_code'       => $code_parts[1],
 		'sector_code'      => $code_parts[2],
 		'activity_name_fr' => $row['activity_name_fr'] ?? '',
+		'activity_name_en' => $row['activity_name_en'] ?? '',
 		'branch_field'     => $sector['sector_name_ar'] ?? '',
 		'content_fr'       => $row['content_fr'] ?? '',
+		'content_en'       => $row['content_en'] ?? '',
+		'english_translation_source' => $row['english_translation_source'] ?? '',
+		'english_translation_review_status' => $row['english_translation_review_status'] ?? '',
 		'french_content_source' => $row['french_content_source'] ?? '',
 		'legal_conditions' => $row['legal_conditions'] ?? '',
 		'sort_order'       => absint($row['sort_order'] ?? 0),
@@ -604,12 +632,12 @@ function cam_crafts_atlas_get_activities(WP_REST_Request $request) {
 	$keyword_query = trim((string) $request->get_param('q'));
 	foreach ($posts as $post) {
 		$item = cam_crafts_atlas_format_item($post);
-		if ($name_query !== '' && !cam_crafts_atlas_contains($item['activity_name'] . ' ' . $item['activity_name_fr'], $name_query)) {
+		if ($name_query !== '' && !cam_crafts_atlas_contains($item['activity_name'] . ' ' . $item['activity_name_fr'] . ' ' . $item['activity_name_en'], $name_query)) {
 			continue;
 		}
 		$searchable = implode(' ', [
-			$item['activity_code'], $item['activity_name'], $item['activity_name_fr'],
-			$item['branch_field'], $item['content_ar'], $item['content_fr'], $item['legal_conditions'],
+			$item['activity_code'], $item['activity_name'], $item['activity_name_fr'], $item['activity_name_en'],
+			$item['branch_field'], $item['content_ar'], $item['content_fr'], $item['content_en'], $item['legal_conditions'],
 		]);
 		if ($keyword_query !== '' && !cam_crafts_atlas_contains($searchable, $keyword_query)) {
 			continue;
@@ -645,6 +673,7 @@ function cam_crafts_atlas_format_item(WP_Post $post) {
 		'activity_code'    => $activity_code,
 		'activity_name'    => get_the_title($post),
 		'activity_name_fr' => (string) $get('activity_name_fr'),
+		'activity_name_en' => (string) $get('activity_name_en'),
 		'field_code'       => $field_code,
 		'sector_code'      => $sector_code,
 		'branch_field'     => (string) ($get('branch_field') ?: ($sector['sector_name_ar'] ?? '')),
@@ -652,6 +681,9 @@ function cam_crafts_atlas_format_item(WP_Post $post) {
 		'content_ar_source' => (string) $get('content_ar_source'),
 		'content_ar_review_status' => (string) $get('content_ar_review_status'),
 		'content_fr'       => (string) $get('content_fr'),
+		'content_en'       => (string) $get('content_en'),
+		'english_translation_source' => (string) $get('english_translation_source'),
+		'english_translation_review_status' => (string) $get('english_translation_review_status'),
 		'legal_conditions' => (string) $get('legal_conditions'),
 		'sort_order'       => (int) $get('sort_order'),
 	];

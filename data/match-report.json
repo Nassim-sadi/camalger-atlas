@@ -24,5 +24,11 @@
       "activity_code": "03-24-002",
       "note": "Arabic activity name in the workbook says طبوغرافي, while the French source names typographe and its description concerns printing. Verify the Arabic activity name against the official source."
     }
-  ]
+  ],
+  "english_names_translated": 338,
+  "english_content_translated": 337,
+  "english_content_missing_codes": [
+    "03-22-007"
+  ],
+  "english_translation_source": "AI translations generated from Arabic activity names and descriptions; pending editorial review."
 }
